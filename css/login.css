@@ -1,0 +1,82 @@
+/*  عامة */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Tahoma", sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #1D3557, #457B9D);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  flex-direction: column;
+}
+
+/* العنوان وصف=============================== */
+h1 {
+  color: #1D3557;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #f3efed;
+}
+
+/* ====================*/
+form {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 25px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+  text-align: right; 
+}
+
+/* ==================العناوين*/
+label {
+  display: block;
+  margin-bottom: 5px;
+  color: #fff;
+  font-size: 14px;
+}
+
+/* ===========tupe*/
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+  border: 2px solid #1D3557;
+}
+
+/* ====================================زر تسجيل الدخول */
+input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background: #457B9D;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+  background: #1D3557;
+}

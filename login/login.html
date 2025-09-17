@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="../css/login.css">
+  <title>تسجيل الدخول | Abody EduTech</title>
+</head>
+<body>
+
+<form id="loginForm" action="#" method="post">
+  <label for="email">البريد الاكتروني</label><br>
+  <input type="email" id="email" name="email" placeholder="البريد الاكتروني" required><br><br>
+
+  <label for="password">كلمة المرور</label><br>
+  <input type="password" id="password" name="password" placeholder="كلمة المرور"><br><br>
+
+  <input type="submit" value="تسجيل الدخول">
+</form>
+
+<p id="loginMessage" style="color:green; display:none;">تم تسجيل الدخول بنجاح! جاري التحويل...</p>
+
+<script>
+  const form = document.getElementById('loginForm');
+  const message = document.getElementById('loginMessage');
+
+  form.addEventListener('submit', function(event) {
+    event.preventDefault(); // منع إعادة تحميل الصفحة
+
+    // يمكنك إضافة التحقق من البريد وكلمة المرور هنا إذا أردت
+    message.style.display = 'block';
+
+    // التحويل مباشرة بعد التحقق
+    window.location.href = '../index.html';
+  });
+</script>
+  
+</body>
+</html>
